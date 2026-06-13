@@ -14,3 +14,4 @@ class AlertManager:
             "vehicle_id": vehicle_id,
             "alert": status
         }
+        # ..

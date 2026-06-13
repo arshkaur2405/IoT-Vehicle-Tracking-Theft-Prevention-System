@@ -76,3 +76,4 @@ class ReportGenerator:
             )
 
         doc.build(content)
+        # ..

@@ -35,3 +35,4 @@ def is_inside_geofence(lat, lon):
     )
 
     return distance <= SAFE_RADIUS_KM
+# ..

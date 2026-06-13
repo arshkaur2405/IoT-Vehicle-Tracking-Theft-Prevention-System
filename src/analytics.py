@@ -48,3 +48,4 @@ class FleetAnalytics:
             })
             .reset_index()
         )
+        # ..

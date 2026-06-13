@@ -147,3 +147,4 @@ class VehicleTracker:
                     ALERT_LOG_FILE,
                     alert
                 )
+                # ..

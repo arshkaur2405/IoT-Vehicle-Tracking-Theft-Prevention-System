@@ -22,3 +22,4 @@ class VehicleHealth:
             return "HEALTHY"
 
         return ", ".join(issues)
+    # ..

@@ -140,3 +140,4 @@ class VehicleSimulator:
             temp -= random.uniform(2, 5)
 
         return round(temp, 2)
+    # ..
